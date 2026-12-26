@@ -69,6 +69,76 @@
    "size": 945126,
    "sha1": "0abe11a5b9ddcb76e2e9039556ef6abecb66934b",
    "by": "neomqni"
+  },
+  {
+   "id": "0bf2abd87489dbe4d2ac",
+   "file": "brewinandchewin-fabric-4.5.01.21.1.jar",
+   "size": 1548542,
+   "sha1": "0bf2abd87489dbe4d2ace27fbb3fe72510febe8f",
+   "by": "neomqni"
+  },
+  {
+   "id": "075cba0f21a12bf62b13",
+   "file": "Carved-Wood-fabric-1.21.1-1.9.8-B.jar",
+   "size": 2897856,
+   "sha1": "075cba0f21a12bf62b13ef6c58170dbfc4228244",
+   "by": "neomqni"
+  },
+  {
+   "id": "c27f98b4ac87d266db78",
+   "file": "Chimes-v2.1.1-1.21.1-Fabric.jar",
+   "size": 12472949,
+   "sha1": "c27f98b4ac87d266db78822d5b8bb0828e1b296d",
+   "by": "neomqni"
+  },
+  {
+   "id": "add18f65d7b131e05313",
+   "file": "chipped-fabric-1.21.1-4.0.2.jar",
+   "size": 15016830,
+   "sha1": "add18f65d7b131e05313cd98069cb71adac3483c",
+   "by": "neomqni"
+  },
+  {
+   "id": "5d82342a2df53fd6df71",
+   "file": "cloth-config-15.0.140-fabric-1.21.1.jar",
+   "size": 1157166,
+   "sha1": "5d82342a2df53fd6df712bfdd583a811572918a4",
+   "by": "neomqni"
+  },
+  {
+   "id": "158b05c6345142b8f24d",
+   "file": "coins-1.0.0(2).jar",
+   "size": 15786,
+   "sha1": "158b05c6345142b8f24de9af64cf7e19f3798a78",
+   "by": "neomqni"
+  },
+  {
+   "id": "ec5a54f75e9af1118ac1",
+   "file": "coldbreath-1.5.3.jar",
+   "size": 87466,
+   "sha1": "ec5a54f75e9af1118ac1c90494339dbd9220e129",
+   "by": "neomqni"
+  },
+  {
+   "id": "9da96bf5f5a1e486f2b4",
+   "file": "creativecore_fabric_v2.13.54_mc1.21.1.jar",
+   "size": 1257310,
+   "sha1": "9da96bf5f5a1e486f2b41200cc0b820783e77aac",
+   "by": "neomqni"
+  },
+  {
+   "id": "b334f7d1dba1005be8d3",
+   "file": "curios-fabric-1.0.0.jar",
+   "size": 131561,
+   "sha1": "b334f7d1dba1005be8d3bfa48981e77e418b6855",
+   "by": "neomqni"
+  },
+  {
+   "id": "c79c34389789ccf2bd28",
+   "file": "diegesis-fabric-1.21.1-1.0.0-beta.19.4.jar",
+   "size": 1173212,
+   "sha1": "c79c34389789ccf2bd2878876bc3cdc5e309cebb",
+   "by": "neomqni"
   }
  ]
 }
