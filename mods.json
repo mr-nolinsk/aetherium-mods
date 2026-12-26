@@ -209,6 +209,76 @@
    "size": 962362,
    "sha1": "f16a343bfd3314a0153188a3a8a3c9d452ed7a28",
    "by": "neomqni"
+  },
+  {
+   "id": "9f1b9337eaad7c304922",
+   "file": "ferdinandsflowers-4.0.1-1.21.1-fabric.jar",
+   "size": 1942090,
+   "sha1": "9f1b9337eaad7c30492273e975083d202c906fa2",
+   "by": "neomqni"
+  },
+  {
+   "id": "a4d0f877ae4986a6fd4f",
+   "file": "fivefold-beast-fabric-1.21.1-1.1.0.jar",
+   "size": 3787327,
+   "sha1": "a4d0f877ae4986a6fd4f40f362314aeaa9f0879a",
+   "by": "neomqni"
+  },
+  {
+   "id": "18bf1f21cd2db6dcd4e4",
+   "file": "ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+   "size": 633065,
+   "sha1": "18bf1f21cd2db6dcd4e42db85eae54e2a49a48ee",
+   "by": "neomqni"
+  },
+  {
+   "id": "b3a6aff6ffff34d20ffd",
+   "file": "geckolib-fabric-1.21.1-4.9.3.jar",
+   "size": 664463,
+   "sha1": "b3a6aff6ffff34d20ffde1faa640bcf17ff4b646",
+   "by": "neomqni"
+  },
+  {
+   "id": "e2aa2bbeb043a8e49f56",
+   "file": "GlitchCore-fabric-1.21.1-2.1.0.2.jar",
+   "size": 329237,
+   "sha1": "e2aa2bbeb043a8e49f5645e3f3248e7c764ce1b6",
+   "by": "neomqni"
+  },
+  {
+   "id": "7ee63459a801e096751e",
+   "file": "gwent-0.1.1.jar",
+   "size": 25758867,
+   "sha1": "7ee63459a801e096751eaaea45b9ca52dd94b915",
+   "by": "neomqni"
+  },
+  {
+   "id": "a9579fecd7ed429c282b",
+   "file": "handcrafted-fabric-1.21.1-4.0.3.jar",
+   "size": 7127377,
+   "sha1": "a9579fecd7ed429c282be21d5c921d220197acc6",
+   "by": "neomqni"
+  },
+  {
+   "id": "2a5943926c79722e1236",
+   "file": "handson_delight-fabric-1.21.1-1.8.1.jar",
+   "size": 1968998,
+   "sha1": "2a5943926c79722e12362d047aa3ef6896c956ba",
+   "by": "neomqni"
+  },
+  {
+   "id": "4e0df4011503b4b36ba6",
+   "file": "iris-fabric-1.8.8-mc1.21.1.jar",
+   "size": 2690177,
+   "sha1": "4e0df4011503b4b36ba69877ea7247c1a47fea00",
+   "by": "neomqni"
+  },
+  {
+   "id": "0638e763f458e2c423e9",
+   "file": "kaleidoscopecookery-1.0.1-fabric-mc1.21.1.jar",
+   "size": 1468219,
+   "sha1": "0638e763f458e2c423e9f48860a34f20551a5c37",
+   "by": "neomqni"
   }
  ]
 }
