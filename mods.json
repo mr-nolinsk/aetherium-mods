@@ -349,6 +349,76 @@
    "size": 204541,
    "sha1": "2985c208766cde078a39c22b5ad989b74b7bc490",
    "by": "neomqni"
+  },
+  {
+   "id": "3327f3dc765262d2dca2",
+   "file": "plotno-fabric-1.21.1-1.1.0.jar",
+   "size": 156210,
+   "sha1": "3327f3dc765262d2dca235c6541d7e7c5f02123c",
+   "by": "neomqni"
+  },
+  {
+   "id": "a9c2ef9eb192fcb31eb9",
+   "file": "resourcefullib-fabric-1.21-3.0.11.jar",
+   "size": 484468,
+   "sha1": "a9c2ef9eb192fcb31eb9e4f38eb6ba0841cddee7",
+   "by": "neomqni"
+  },
+  {
+   "id": "c945665da9813789839b",
+   "file": "SereneSeasons-fabric-1.21.1-10.1.0.9.jar",
+   "size": 389904,
+   "sha1": "c945665da9813789839bea82281447c0cdd4860f",
+   "by": "neomqni"
+  },
+  {
+   "id": "1e81f08a39ec40e5674e",
+   "file": "signpost-fabric-1.21.1-2.04.1.jar",
+   "size": 1258742,
+   "sha1": "1e81f08a39ec40e5674e1d009d1ae7968f28b2b0",
+   "by": "neomqni"
+  },
+  {
+   "id": "69ac92ecf0168d0d2f4f",
+   "file": "skinrestorer-2.4.1+1.21-fabric.jar",
+   "size": 190028,
+   "sha1": "69ac92ecf0168d0d2f4fbde31da2ed167b465d86",
+   "by": "neomqni"
+  },
+  {
+   "id": "ace0907aedb3ac94e61a",
+   "file": "snowyspirit-1.21.1-3.2.0-fabric.jar",
+   "size": 5353011,
+   "sha1": "ace0907aedb3ac94e61a1cc76268bbbcdfb43dbe",
+   "by": "neomqni"
+  },
+  {
+   "id": "66160fac4fdb9ddd854c",
+   "file": "sodium-extra-fabric-0.6.0+mc1.21.1.jar",
+   "size": 373661,
+   "sha1": "66160fac4fdb9ddd854c5ed068fc329d24d09fd1",
+   "by": "neomqni"
+  },
+  {
+   "id": "928a2598178c3a58b063",
+   "file": "sodium-fabric-0.6.13+mc1.21.1.jar",
+   "size": 1297761,
+   "sha1": "928a2598178c3a58b0638bab842f467d2e49251a",
+   "by": "neomqni"
+  },
+  {
+   "id": "11bff7127c2d01a97c93",
+   "file": "sodiumdynamiclights-fabric-1.0.10-1.21.1.jar",
+   "size": 899434,
+   "sha1": "11bff7127c2d01a97c931cda6012c8d2c3e1f39f",
+   "by": "neomqni"
+  },
+  {
+   "id": "3b80027d2ed279b26b2d",
+   "file": "sound-physics-remastered-fabric-1.21.1-1.5.2.jar",
+   "size": 205305,
+   "sha1": "3b80027d2ed279b26b2d300b9545fe5b1c40ff60",
+   "by": "neomqni"
   }
  ]
 }
