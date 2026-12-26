@@ -1,3 +1,74 @@
 {
- "mods": []
+ "mods": [
+  {
+   "id": "5e6b748adabb26eaa3de",
+   "file": "aestheticedges-1.21.1_fabric_v2.0.0.jar",
+   "size": 15820579,
+   "sha1": "5e6b748adabb26eaa3deec120e1b842ebae9c6f9",
+   "by": "neomqni"
+  },
+  {
+   "id": "9cdc7e8d37e8b3c3ebcf",
+   "file": "aestheticstairs-1.21.1_fabric_v2.0.0.jar",
+   "size": 5319787,
+   "sha1": "9cdc7e8d37e8b3c3ebcfaa2f31097db1afd61722",
+   "by": "neomqni"
+  },
+  {
+   "id": "c848fbabce51457958e9",
+   "file": "aestheticwindows-1.21.1_fabric_v2.0.0.jar",
+   "size": 9698393,
+   "sha1": "c848fbabce51457958e978978130c89b005fe292",
+   "by": "neomqni"
+  },
+  {
+   "id": "9cc99403cd0aedda484c",
+   "file": "aetherium-chat-1.0.1.jar",
+   "size": 21743,
+   "sha1": "9cc99403cd0aedda484c8898890e9a34f522dfe9",
+   "by": "neomqni"
+  },
+  {
+   "id": "7573561c88aef4ca2f70",
+   "file": "AmbientSounds_FABRIC_v6.3.11_mc1.21.1.jar",
+   "size": 84824008,
+   "sha1": "7573561c88aef4ca2f70366be8005bbd68874f74",
+   "by": "neomqni"
+  },
+  {
+   "id": "c2f992081bdc4795ed6d",
+   "file": "another_furniture-fabric-4.0.2-1.21.1.jar",
+   "size": 2398841,
+   "sha1": "c2f992081bdc4795ed6d87771a3b5f7c71103785",
+   "by": "neomqni"
+  },
+  {
+   "id": "40207f77dcce4b19e64d",
+   "file": "architectury-13.0.12-fabric.jar",
+   "size": 600949,
+   "sha1": "40207f77dcce4b19e64d2ad8ec53ecdf53147278",
+   "by": "neomqni"
+  },
+  {
+   "id": "505f08e419c99666bbaf",
+   "file": "athena-fabric-1.21-4.0.1.jar",
+   "size": 83716,
+   "sha1": "505f08e419c99666bbafea92a8f0e32bd22413e6",
+   "by": "neomqni"
+  },
+  {
+   "id": "ba0eb78e1ef4edc96d54",
+   "file": "backpacks-1.0.0(1).jar",
+   "size": 44671,
+   "sha1": "ba0eb78e1ef4edc96d54a773ac7308ad691a7f27",
+   "by": "neomqni"
+  },
+  {
+   "id": "0abe11a5b9ddcb76e2e9",
+   "file": "beautify-3.7.0-fabric-1.21.1.jar",
+   "size": 945126,
+   "sha1": "0abe11a5b9ddcb76e2e9039556ef6abecb66934b",
+   "by": "neomqni"
+  }
+ ]
 }
