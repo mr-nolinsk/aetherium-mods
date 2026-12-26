@@ -279,6 +279,76 @@
    "size": 1468219,
    "sha1": "0638e763f458e2c423e9f48860a34f20551a5c37",
    "by": "neomqni"
+  },
+  {
+   "id": "2e4a44a6f86a9ac4339a",
+   "file": "letsdo-foundation-fabric-1.1.0.jar",
+   "size": 757023,
+   "sha1": "2e4a44a6f86a9ac4339ae0a8ccc8cb927e24e4d3",
+   "by": "neomqni"
+  },
+  {
+   "id": "981d846329c1b1649f56",
+   "file": "letsdo-furniture-fabric-1.1.10.jar",
+   "size": 4895363,
+   "sha1": "981d846329c1b1649f563c48e2d9b5df46fc0389",
+   "by": "neomqni"
+  },
+  {
+   "id": "5b1d5c74fc217dbb5e8c",
+   "file": "letsdo-vinery-fabric-1.5.6.jar",
+   "size": 2528680,
+   "sha1": "5b1d5c74fc217dbb5e8c52e413daec4fee6e3d87",
+   "by": "neomqni"
+  },
+  {
+   "id": "694c9b998257f2d7d4ab",
+   "file": "magic_vibe_decorations-4.0.0-fabric-1.21.1_1.jar",
+   "size": 1239157,
+   "sha1": "694c9b998257f2d7d4ab938b42ea4e0b74b9ff92",
+   "by": "neomqni"
+  },
+  {
+   "id": "e2699ef71618c54fc03c",
+   "file": "malilib-fabric-1.21-0.21.10.jar",
+   "size": 1411200,
+   "sha1": "e2699ef71618c54fc03c6c8b28e336603596dcef",
+   "by": "neomqni"
+  },
+  {
+   "id": "c987bbb2aa9b01da8604",
+   "file": "mcw-paintings-1.1.0-mc1.21.1fabric.jar",
+   "size": 179348,
+   "sha1": "c987bbb2aa9b01da8604f955a26f9d06876d25c3",
+   "by": "neomqni"
+  },
+  {
+   "id": "35724514c6ab57ac2553",
+   "file": "moonlight-1.21.1-3.8.3-fabric.jar",
+   "size": 2353010,
+   "sha1": "35724514c6ab57ac255364c7b385dde7c0991a57",
+   "by": "neomqni"
+  },
+  {
+   "id": "b4ed02bf7c587daa51d8",
+   "file": "NaturesSpiritFabric-2.2.6-1.21.1.jar",
+   "size": 19140719,
+   "sha1": "b4ed02bf7c587daa51d898c8fa583acef975e0a4",
+   "by": "neomqni"
+  },
+  {
+   "id": "a8bb6e25807682e72c23",
+   "file": "packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+   "size": 46623,
+   "sha1": "a8bb6e25807682e72c23bf4065f3cd5f6373ece3",
+   "by": "neomqni"
+  },
+  {
+   "id": "2985c208766cde078a39",
+   "file": "player-animation-lib-fabric-2.0.4-1.21.1.jar",
+   "size": 204541,
+   "sha1": "2985c208766cde078a39c22b5ad989b74b7bc490",
+   "by": "neomqni"
   }
  ]
 }
